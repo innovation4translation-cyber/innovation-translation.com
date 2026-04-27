@@ -1,0 +1,31 @@
+<svg width="800" height="500" xmlns="http://www.w3.org/2000/svg">
+  <!-- Embed the existing background image -->
+  <image href="blog_legal.png" width="100%" height="100%" preserveAspectRatio="xMidYMid slice" />
+  
+  <!-- Add a slight dark gradient overlay for better text/flag contrast if needed -->
+  <rect width="100%" height="100%" fill="rgba(0,0,0,0.1)" />
+
+  <!-- Spanish Flag Overlay (Top Right Corner) -->
+  <g transform="translate(680, 20) scale(0.8)">
+    <!-- Flag border/shadow -->
+    <rect x="-2" y="-2" width="104" height="70" fill="rgba(0,0,0,0.3)" rx="4" ry="4" />
+    
+    <!-- Flag bands -->
+    <!-- Red top -->
+    <rect x="0" y="0" width="100" height="16.66" fill="#AA151B" />
+    <!-- Yellow middle -->
+    <rect x="0" y="16.66" width="100" height="33.33" fill="#F1BF00" />
+    <!-- Red bottom -->
+    <rect x="0" y="49.99" width="100" height="16.66" fill="#AA151B" />
+    
+    <!-- Simplified Coat of arms placeholder (small circle to represent it, as it's complex) -->
+    <circle cx="33" cy="33.33" r="8" fill="#AA151B" />
+    <circle cx="33" cy="33.33" r="6" fill="#fff" />
+  </g>
+  
+  <!-- Add a badge/text overlay to make it look professional -->
+  <g transform="translate(150, 420)">
+    <rect x="0" y="0" width="500" height="60" fill="rgba(255, 255, 255, 0.9)" rx="8" ry="8" />
+    <text x="250" y="40" font-family="'Cairo', sans-serif, Arial" font-size="28" font-weight="bold" fill="#AA151B" text-anchor="middle">ترجمة معتمدة للسفارة الإسبانية</text>
+  </g>
+</svg>
